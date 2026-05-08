@@ -189,8 +189,3 @@ PORT=5000
 - View and update status of their tasks
 - See personal dashboard stats
 
----
-
-## License
-
-MIT
